@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minnatul Huda Notification</title>
+<style type="text/css">
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #f1f5f9;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        -webkit-font-smoothing: antialiased;
+    }
+    .wrapper {
+        width: 100%;
+        table-layout: fixed;
+        background-color: #f1f5f9;
+        padding-bottom: 40px;
+    }
+    .main {
+        background-color: #ffffff;
+        margin: 0 auto;
+        width: 100%;
+        max-width: 600px;
+        border-spacing: 0;
+        color: #334155;
+        border-radius: 16px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        overflow: hidden;
+    }
+    .header {
+        padding: 30px 0;
+        text-align: center;
+        background-color: #059669; /* Emerald 600 */
+        background-image: linear-gradient(to bottom right, #059669, #047857);
+    }
+    .logo {
+        width: 80px;
+        height: auto;
+        display: block;
+        margin: 0 auto 10px;
+    }
+    .app-name {
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .content {
+        padding: 40px 30px;
+        text-align: center;
+    }
+    h1 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #1e293b;
+        margin: 0 0 20px;
+    }
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+        color: #475569;
+        margin: 0 0 20px;
+    }
+    .otp-container {
+        margin: 30px 0;
+    }
+    .otp-code {
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 36px;
+        font-weight: 800;
+        letter-spacing: 8px;
+        color: #059669;
+        background-color: #ecfdf5;
+        padding: 20px;
+        border-radius: 12px;
+        border: 2px dashed #10b981;
+        display: inline-block;
+    }
+    .note {
+        font-size: 13px;
+        color: #ef4444; /* Red 500 */
+        font-weight: 600;
+        background-color: #fef2f2;
+        padding: 10px;
+        border-radius: 8px;
+        display: inline-block;
+    }
+    .footer {
+        background-color: #f8fafc;
+        padding: 20px;
+        text-align: center;
+        font-size: 12px;
+        color: #94a3b8;
+        border-top: 1px solid #e2e8f0;
+    }
+    .footer a {
+        color: #059669;
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+    <div class="wrapper">
+        <br>
+        <table class="main">
+            <!-- HEADER -->
+            <tr>
+                <td class="header">
+                    <img src="/gambar/logo.png" alt="Logo Minnatul Huda" class="logo">
+                    <p class="app-name">Pondok Pesantren Minnatul Huda</p>
+                </td>
+            </tr>
+
+            <!-- BODY CONTENT -->
+            <tr>
+                <td class="content">
+                    <!-- Judul Dinamis (Verifikasi Akun / Login Admin / Lupa Password) -->
+                    <h1>{{title}}</h1>
+
+                    <p>Halo <strong>{{nama}}</strong>,</p>
+                    
+                    <!-- Pesan Dinamis -->
+                    <p>{{message}}</p>
+
+                    <!-- Kode OTP / Password -->
+                    <div class="otp-container">
+                        <div class="otp-code">{{otp}}</div>
+                    </div>
+
+                    <!-- Catatan Footer Dinamis (Durasi / Keamanan) -->
+                    <div class="note">
+                        ⚠️ {{footer_note}}
+                    </div>
+                </td>
+            </tr>
+
+            <!-- FOOTER -->
+            <tr>
+                <td class="footer">
+                    <p>Email ini dikirim secara otomatis oleh sistem keamanan Minnatul Huda.<br>
+                    Jika Anda tidak merasa melakukan permintaan ini, silakan abaikan email ini.</p>
+                    <p>&copy; 2025 Yayasan Pendidikan Minnatul Huda.<br>
+                    Cibogo Peuntas, Plered, Purwakarta.</p>
+                </td>
+            </tr>
+        </table>
+        <br>
+    </div>
+</body>
+</html>

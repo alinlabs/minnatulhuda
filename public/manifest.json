@@ -1,0 +1,21 @@
+{
+  "name": "Pondok Pesantren Minnatul Huda",
+  "short_name": "Minnatul Huda",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#065f46",
+  "description": "Aplikasi Resmi Pondok Pesantren Minnatul Huda - Purwakarta",
+  "icons": [
+    {
+      "src": "/gambar/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/gambar/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

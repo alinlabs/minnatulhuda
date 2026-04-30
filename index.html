@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Pondok Pesantren Minnatul Huda | Pendidikan Islam Modern & Berprestasi</title>
+
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="/gambar/logo.ico" />
+
+    <meta name="description" content="Selamat datang di Pondok Pesantren Minnatul Huda." />
+    <meta name="theme-color" content="#065f46" />
+
+    <!-- Default Open Graph & Twitter Image Meta Tags -->
+    <meta property="og:image" content="/gambar/metatag_umum.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="/gambar/metatag_umum.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "url": "https://aistudiocdn.com/url@^0.11.4",
+    "vite": "https://aistudiocdn.com/vite@^7.2.7",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.2",
+    "@emailjs/browser": "https://aistudiocdn.com/@emailjs/browser@^4.4.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/src/index.css">
+</head>
+
+  <body class="text-gray-800 font-inter">
+    <div id="root"></div>
+
+    <!-- ENTRY FILE -->
+    <script type="module" src="/src/index.tsx"></script>
+
+    <script>
+      // Safe Service Worker Registration
+      if ("serviceWorker" in navigator) {
+        window.addEventListener('load', () => {
+          // Only register if we are on a valid http/https protocol (avoids blob/data URI errors in previews)
+          if (!window.location.protocol.startsWith('http')) return;
+
+          try {
+            // Construct absolute URL relative to the current page to ensure origin match
+            const swUrl = new URL('./service-worker.js', window.location.href).href;
+            
+            navigator.serviceWorker.register(swUrl)
+              .then(registration => {
+                // SW Registered successfully
+              })
+              .catch(error => {
+                // Silently ignore errors to keep console clean in preview environments
+              });
+          } catch (e) {
+            // Ignore URL construction errors
+          }
+        });
+      }
+    </script>
+</body>
+</html>

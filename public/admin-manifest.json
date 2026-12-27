@@ -1,0 +1,21 @@
+{
+  "name": "Panel Admin Minnatul Huda",
+  "short_name": "Admin MH",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e293b",
+  "description": "Panel Administrasi Resmi Pondok Pesantren Minnatul Huda",
+  "icons": [
+    {
+      "src": "/gambar/adminpanel.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/gambar/adminpanel.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

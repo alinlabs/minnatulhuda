@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /daftar
+Disallow: /api/
+
+Sitemap: https://www.minnatulhuda.com/sitemap.xml

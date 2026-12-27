@@ -1,0 +1,32 @@
+{
+  "id": "https://www.minnatulhuda.com/",
+  "name": "Pondok Pesantren Minnatul Huda",
+  "short_name": "Minnatul Huda",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#065f46",
+  "description": "Portal Resmi Pondok Pesantren Terpadu Minnatul Huda Purwakarta: diniyah, tahfidz, MI, MTs, SMP, MA, SMK, dan PPDB online.",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/gambar/logo.png",
+      "sizes": "480x480",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/gambar/og-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

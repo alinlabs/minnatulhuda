@@ -1,0 +1,40 @@
+CREATE TABLE IF NOT EXISTS siswa (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    jenjang VARCHAR(50) NOT NULL,
+    jurusan VARCHAR(50),
+    nisn VARCHAR(20) NOT NULL,
+    kip VARCHAR(50),
+    asal_sekolah VARCHAR(255) NOT NULL,
+    nama VARCHAR(255) NOT NULL,
+    tempat_lahir VARCHAR(100) NOT NULL,
+    tanggal_lahir DATE NOT NULL,
+    nama_ayah VARCHAR(255) NOT NULL,
+    status_ayah VARCHAR(50) NOT NULL,
+    pekerjaan_ayah VARCHAR(100) NOT NULL,
+    penghasilan_ayah VARCHAR(100) NOT NULL,
+    nama_ibu VARCHAR(255) NOT NULL,
+    status_ibu VARCHAR(50) NOT NULL,
+    pekerjaan_ibu VARCHAR(100) NOT NULL,
+    penghasilan_ibu VARCHAR(100) NOT NULL,
+    telepon VARCHAR(20) NOT NULL,
+    telepon2 VARCHAR(20),
+    email VARCHAR(255) NOT NULL,
+    provinsi VARCHAR(100) NOT NULL,
+    kota VARCHAR(100) NOT NULL,
+    kecamatan VARCHAR(100) NOT NULL,
+    desa VARCHAR(100) NOT NULL,
+    rt INT NOT NULL,
+    rw INT NOT NULL,
+    alamat_detail TEXT NOT NULL,
+    didaftarkan TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    status VARCHAR(50) DEFAULT 'pendaftar',
+    diterima_pada TIMESTAMP NULL
+);
+
+-- Seed Data
+INSERT INTO siswa (jenjang, jurusan, nisn, kip, asal_sekolah, nama, tempat_lahir, tanggal_lahir, nama_ayah, status_ayah, pekerjaan_ayah, penghasilan_ayah, nama_ibu, status_ibu, pekerjaan_ibu, penghasilan_ibu, telepon, telepon2, email, provinsi, kota, kecamatan, desa, rt, rw, alamat_detail, status) VALUES 
+('mi', '-', '0011223344', 'KIP-001', 'RA Al-Hidayah', 'Aisyah Putri', 'Purwakarta', '2016-03-10', 'Ahmad Rizal', 'Hidup', 'PNS', '2jt - 5jt', 'Siti Maryam', 'Hidup', 'PNS', '2jt - 5jt', '081234567891', '', 'aisyah@example.com', 'Jawa Barat', 'Purwakarta', 'Plered', 'Plered', 1, 1, 'Jl. Raya Plered No. 5', 'diterima'),
+('mts', '-', '0123456789', 'KIP-123', 'MI Al-Falah', 'Budi Santoso', 'Jakarta', '2010-05-12', 'Agus Santoso', 'Hidup', 'Karyawan Swasta', '2jt - 5jt', 'Siti Rahma', 'Hidup', 'Ibu Rumah Tangga', '< 1jt', '081234567890', '', 'budi@example.com', 'Jawa Barat', 'Bandung', 'Coblong', 'Dago', 1, 2, 'Jl. Dago Asri No. 10', 'pendaftar'),
+('smpbp', '-', '9876543210', 'KIP-456', 'SDN 2 Maju', 'Andi Firmansyah', 'Bandung', '2008-08-17', 'Rudi Firmansyah', 'Hidup', 'Wiraswasta', '2jt - 5jt', 'Rina Wati', 'Hidup', 'Guru', '2jt - 5jt', '081298765432', '', 'andi@example.com', 'Jawa Barat', 'Bandung', 'Cidadap', 'Hegarmanah', 3, 4, 'Jl. Hegarmanah No. 15', 'diterima'),
+('smks it', 'TKJ', '1122334455', '', 'SMPN 3 Purwakarta', 'Cici Lestari', 'Surabaya', '2007-11-20', 'Bambang', 'Wafat', 'Lainnya', '-', 'Susi', 'Hidup', 'Pedagang', '1jt - 2jt', '081311223344', '', 'cici@example.com', 'Jawa Timur', 'Surabaya', 'Gubeng', 'Airlangga', 5, 6, 'Jl. Airlangga No. 20', 'pendaftar'),
+('ma', 'IPA', '5566778899', 'KIP-789', 'MTsN 1 Purwakarta', 'Dedi Kurniawan', 'Makassar', '2008-02-28', 'Hasan', 'Hidup', 'Petani', '< 1jt', 'Fatimah', 'Hidup', 'Ibu Rumah Tangga', '< 1jt', '081455667788', '081455667789', 'dedi@example.com', 'Sulawesi Selatan', 'Makassar', 'Ujung Pandang', 'Maloku', 7, 8, 'Jl. Maloku No. 25', 'diterima');
